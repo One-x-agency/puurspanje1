@@ -1,0 +1,105 @@
+@import "../../scss/main.scss";
+
+.header-back {
+  background-color: rgb(234 248 255);
+  z-index: 50;
+  position: sticky;
+  top: 0;
+  .border-area {
+    padding: 12px 0px 12px 0px;
+    border-top: 0px solid #e5e7eb;
+    .container {
+      max-width: 1070px;
+      margin: 0 auto;
+      padding: 0 20px;
+      .rating-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .rating-flex-1 {
+          display: flex;
+          align-items: center;
+          gap: 5px;
+          img {
+            margin-right: 5px;
+          }
+          h1 {
+            @include font14;
+            line-height: 20px;
+            font-family: var(--font1);
+            font-weight: 300;
+          }
+          p {
+            font-weight: 500;
+            @include font16;
+            line-height: 24px;
+            font-family: var(--font1);
+            @media (max-width:576px) {
+              display: none;
+            }
+          }
+        }
+      }
+    }
+  }
+  .second-header {
+    padding: 16px 0px;
+    border-top: 1px solid #e5e7eb;
+    @media (max-width: 1024px) {
+      display: none;
+    }
+    .conatiner {
+      max-width: 1070px;
+      margin: 0 auto;
+      padding: 0 20px;
+      .second-header-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .menu-flex {
+          display: flex;
+          gap: 30px;
+          align-items: center;
+          height: 40px;
+          a {
+            font-weight: 500;
+            @include font16;
+            padding: 5px 12px;
+            font-family: var(--font1);
+            text-decoration: none;
+            color: black;
+          }
+        }
+        button {
+          @include orangebutton;
+          font-weight: 600;
+          line-height: 24px;
+          border-radius: 8px;
+          padding: 8px 16px;
+        }
+      }
+    }
+  }
+}
+.tabletback {
+  display: none;
+}
+@media (max-width: 1024px) {
+  .tabletback {
+        border-top: 1px solid #e5e7eb;
+
+    display: block;
+    padding: 16px 0px;
+    background-color: rgb(234, 248, 255);
+    .conatiner {
+      max-width: 1070px;
+      margin: 0 auto;
+      padding: 0 20px;
+      .tabletflex {
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+  }
+}

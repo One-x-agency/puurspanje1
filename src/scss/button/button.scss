@@ -1,0 +1,7 @@
+@mixin orangebutton{
+ background-color: rgb(213 97 10);
+         border: none;
+         color: #fff;
+         @include font16;
+         
+}
